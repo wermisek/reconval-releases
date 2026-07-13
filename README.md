@@ -1,0 +1,1 @@
+# RECONVAL Releases\n\nRelease assets for RECONVAL app — auto-update binary hosting.\n
